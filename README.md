@@ -64,24 +64,3 @@ To help job seekers, students and recruiters understand:
 3. Open the `.pbix` file (or the `.pbip` project, after enabling *Options → Preview features → Power BI Project (.pbip) save option*).
 4. Click **Refresh** if prompted, then explore the slicers.
 
-## 📂 Repository Structure
-
-```
-├── Global AI Jobs 2026.pbix
-├── Global_AI_Jobs_2026_Cleaned.xlsx
-├── images/
-│   ├── 01-global-ai-jobs-overview.png
-│   ├── 02-salary-career-analysis.png
-│   ├── 03-ai-skills-industry-analysis.png
-│   └── 04-hiring-remote-work-trends.png
-└── README.md
-```
-
-## 👤 Author
-
-**Your Name**
-M.Sc. Software Engineering Student
-🔗 [LinkedIn](https://www.linkedin.com/) • 💻 [GitHub](https://github.com/)
-
----
-⭐ If you found this project useful, please give it a star!
